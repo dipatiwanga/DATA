@@ -1,0 +1,10 @@
+load_environments:
+  - env:
+      postgresql_username:
+        env: POSTGRES_USER
+      postgresql_password:
+        env: POSTGRES_PASSWORD
+      postgresql_hostname:
+        env: POSTGRES_HOST
+      postgresql_database:
+        env: POSTGRES_DB
